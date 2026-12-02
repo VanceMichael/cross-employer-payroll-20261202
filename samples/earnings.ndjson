@@ -1,0 +1,4 @@
+{"id":"TS-44","source":"gate","workDay":"2027-04-01","assignment":"H-5","worker":"S-11","kind":"clock","agreement":"J-19","minutes":420,"rateHourlyMinor":2580}
+{"id":"TS-49","source":"site-roster","workDay":"2027-04-03","assignment":"H-8","worker":"S-11","kind":"clock","agreement":"J-19","minutes":480,"rateHourlyMinor":2680}
+{"id":"CM-8","source":"sales","workDay":"2027-03-28","assignment":"H-5","worker":"S-11","kind":"commission","grossMinor":213400}
+{"id":"LC-9","source":"care","workDay":"2027-04-05","assignment":"H-9","worker":"S-15","kind":"careAllowance","grossMinor":71000}

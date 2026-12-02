@@ -1,0 +1,7 @@
+{
+  "people":[{"id":"S-11","account":"Staff-R2","currency":"XLC"},{"id":"S-15","account":null,"currency":"XLC"}],
+  "assignment":[{"id":"H-5","worker":"S-11","employer":"Lumen","region":"ZL","from":"2026-12-01","to":"2027-04-02"},{"id":"H-8","worker":"S-11","employer":"Trails","region":"TC","from":"2027-04-02","to":"2027-12-01"},{"id":"H-9","worker":"S-15","employer":"Trails","region":"TC","from":"2027-03-01","to":"2027-12-01"}],
+  "agreements":[{"agreement":"J-19","worker":"S-11","from":"2027-03-26","to":"2027-04-16","allocation":{"Lumen":0.35,"Trails":0.65},"acceptedBy":["Lumen","Trails"]}],
+  "schemes":[{"region":"ZL","basis":"cash","rate":"0.13","dueDays":10,"reopenDays":75},{"region":"TC","basis":"earning","rate":"0.18","dueDays":14,"reopenDays":92}],
+  "allowance":[{"reference":"D-9","worker":"S-11","year":"2027","limitMinor":420000,"priorUsedMinor":210000,"transferRequestedMinor":170000,"acceptedMinor":150000,"source":"ZL","target":"TC"}]
+}
