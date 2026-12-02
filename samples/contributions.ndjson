@@ -1,0 +1,3 @@
+{"region":"ZL","employee":"S-11","employer":"Lumen","scheme":"SUP-A","period":"2027-03","income":"CM-8","grossEligibleMinor":118000,"at":"2027-03-29T09:15:00+08:00","status":"ACCEPTED","receipt":"SUP-19","postedMinor":5900}
+{"region":"TC","employee":"S-11","employer":"Trails","scheme":"SUP-A","period":"2027-04","income":"TS-49","grossEligibleMinor":54000,"at":"2027-04-08T09:15:00+08:00","status":"ACCEPTED","receipt":"SUP-88","postedMinor":3240}
+{"region":"TC","employee":"S-11","employer":"Trails","scheme":"SUP-A","period":"2027-04","income":"CM-8","at":"2027-04-12T09:15:00+08:00","status":"REFERRED","receipt":"SUP-94","transferFrom":"SUP-19"}
