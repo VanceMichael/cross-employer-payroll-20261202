@@ -25,3 +25,12 @@ test('银行、申报和两地待遇均有独立引用', () => {
   assert(reports.every(row => keys.has(row.lineRef) && sources.schemes.some(scheme => scheme.region === row.region)));
   assert(sources.allowance.every(row => row.acceptedMinor < row.transferRequestedMinor));
 });
+
+test('待遇缴费和移交回执引用同一笔原始合格收入', () => {
+  const rows = read('contributions.ndjson').split('\n').map(line => JSON.parse(line));
+  assert(rows.every(row => earnings.some(item => item.id === row.income && item.worker === row.employee)));
+  for (const row of rows.filter(row => row.transferFrom)) {
+    const source = rows.find(item => item.receipt === row.transferFrom);
+    assert(source && source.income === row.income && source.postedMinor > 0 && source.region !== row.region);
+  }
+});
