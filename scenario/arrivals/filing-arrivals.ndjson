@@ -1,0 +1,5 @@
+{"key":"NL-60","region":"TC","employer":"Trails","period":"2027-03","lineRef":"TS-40","status":"ACCEPTED","receipt":"NR-60","at":"2027-04-08T10:00:00+08:00","note":"TC 按实际发生期受理 3 月借调工时 TS-40 原申报"}
+{"key":"NL-74","region":"TC","employer":"Trails","period":"2027-04","lineRef":"TS-49","status":"ACCEPTED","receipt":"NR-74","at":"2027-04-16T11:00:00+08:00","note":"NL-74 由 PENDING 转 ACCEPTED（旧口径全额 TS-49），需按协议分配出 NL-74-C1 差额"}
+{"key":"NL-4","region":"ZL","employer":"Lumen","period":"2026-12","lineRef":"TS-30","status":"ACCEPTED","receipt":"NR-04","at":"2027-01-12T10:00:00+08:00","note":"2026 财年 ZL 12 月旧账期已签收申报原件"}
+{"key":"NL-5","region":"ZL","employer":"Lumen","period":"2026-12","lineRef":"TS-30","status":"REJECTED","refKey":"NL-4","at":"2027-04-16T10:00:00+08:00","note":"超过 ZL reopenDays=75 的更正窗口，机关不受理覆盖；追溯加薪 RA-26 只能按现金交付月进 2027-04 当期"}
+{"key":"NL-NEW-TC-2027-04-Trails","region":"TC","employer":"Trails","period":"2027-04","lineRef":"TS-44","status":"PARTIAL","receipt":"NR-90","at":"2027-04-17T11:00:00+08:00","acceptedLineRefs":["TS-44","TS-51"],"note":"部分接纳 lineRef 子集；TS-52/TS-54/TS-55 未接纳，须附原申报关联补报"}

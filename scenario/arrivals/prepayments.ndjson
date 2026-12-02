@@ -1,0 +1,3 @@
+{"id":"PR-1","worker":"S-11","employer":"Lumen","region":"ZL","amountMinor":50000,"at":"2027-04-05T10:00:00+08:00","memo":"4 月月度前置预付，限 Lumen/ZL 同主体 4 月所属包抵扣"}
+{"id":"PR-2","worker":"S-15","employer":"Trails","region":"TC","amountMinor":10000,"at":"2027-04-08T10:00:00+08:00","memo":"照护假期间前置预付，Trails/TC 同主体抵扣"}
+{"id":"PR-3","worker":"S-11","employer":"Lumen","region":"ZL","targetEmployer":"Trails","targetRegion":"TC","amountMinor":20000,"at":"2027-04-06T10:00:00+08:00","handoverRef":"D-9","memo":"旧主体 Lumen 预付余额，凭年度交接声明 D-9 转到新主体 Trails/TC 批次抵扣"}

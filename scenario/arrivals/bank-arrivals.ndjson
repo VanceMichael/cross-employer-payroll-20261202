@@ -1,0 +1,4 @@
+{"kind":"TRANSFER","batch":"BT-8","employer":"Lumen","worker":"S-11","earning":"CM-8","transfer":"BK-01","at":"2027-04-12T10:00:00+08:00","status":"PAID","amountMinor":112000,"memo":"BT-8 首期 1120.00 XLC 到账确认（原 ACCEPTED 指令转 PAID）"}
+{"kind":"BATCH_CLAIM","batch":"BT-10","employer":"Lumen","worker":"","earning":"","transfer":"CLAIM-BT-10","at":"2027-04-13T16:00:00+08:00","status":"ACCEPTED","amountMinor":0,"claimBy":"Lumen 财务 周珩","memo":"BT-10 批次认领：含 BK-03，用途待与 CM-8 核对"}
+{"kind":"TRANSFER","batch":"BT-10","employer":"Lumen","worker":"S-11","earning":"CM-8","transfer":"BK-03","at":"2027-04-13T15:30:00+08:00","status":"PAID","amountMinor":97440,"caseId":"INV-1","memo":"旧主体一笔实发 974.40 XLC，批次用途与对应应发尚未查明"}
+{"kind":"TRANSFER","batch":"BT-15","employer":"Trails","worker":"S-11","earning":"CM-8","transfer":"BK-04","at":"2027-04-14T09:20:00+08:00","status":"SENT","amountMinor":50000,"caseId":"INV-2","memo":"新主体收到表面相同的 CM-8 补发请求 500.00 XLC，待确认第二笔支出范围"}

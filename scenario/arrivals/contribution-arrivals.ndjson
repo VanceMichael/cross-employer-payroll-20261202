@@ -1,0 +1,2 @@
+{"region":"ZL","employee":"S-11","employer":"Lumen","scheme":"SUP-A","period":"2026-12","income":"TS-30","grossEligibleMinor":20000,"at":"2027-01-10T09:00:00+08:00","status":"ACCEPTED","receipt":"SUP-01","postedMinor":1000,"note":"2026-12 旧账期 SUP-A 回执：核定基数 20000，员工缴 5%=1000"}
+{"region":"TC","employee":"S-11","employer":"Trails","scheme":"SUP-A","period":"2027-04","income":"CM-8","at":"2027-04-16T12:00:00+08:00","status":"REJECTED","receipt":"SUP-94","transferFrom":"SUP-19","note":"TC 驳回跨主体移交：SUP-19 是 ZL 回执（CM-8 已缴 5900），不能作为 TC 新增缴费；仅保留为转移证据"}
